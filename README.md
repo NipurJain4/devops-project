@@ -126,31 +126,7 @@ Examples:
 - [ ] CI/CD pipelines
 - [ ] Ansible playbooks
 
-## 🏷️ Versioning
 
-This project uses [Semantic Versioning](https://semver.org/). For available versions, see the [tags on this repository](../../tags).
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👥 Authors
-
-- **Your Name** - *Initial work* - [YourGitHub](https://github.com/yourusername)
-
-## 🙏 Acknowledgments
-
-- DevOps community for best practices
-- Git documentation and tutorials
-- Open source tools and technologies used
-
-## 📞 Support
-
-If you have any questions or need help, please:
-1. Check the [documentation](docs/)
-2. Search existing [issues](../../issues)
-3. Create a new [issue](../../issues/new)
-
----
 
 **Happy DevOps! 🚀**
